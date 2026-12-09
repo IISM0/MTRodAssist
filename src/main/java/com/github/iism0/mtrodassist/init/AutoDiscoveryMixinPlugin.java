@@ -1,4 +1,4 @@
-package com.example.init;
+package com.github.iism0.mtrodassist.init;
 
 import org.spongepowered.asm.lib.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
